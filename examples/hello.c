@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* examples/hello.c: the smallest bbcpu host. It places an x86-64 function in memory, tells bbcpu
  * that the memory is guest code, and calls it. Build: build.sh; run: out/hello. */
 #include "cpu/bbcpu.h"

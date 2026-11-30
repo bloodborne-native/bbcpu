@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu JIT (arm64 hosts): guest basic blocks translated to arm64 code.
  *
  * Registers: guest rax..r15 live in x19-x26, x9-x15, x27 while translated code runs; x28 holds

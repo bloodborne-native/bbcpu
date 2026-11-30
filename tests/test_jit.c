@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* tests/test_jit.c (arm64): maps the x86-64 executable built from tests/jit_guest.c at its link
  * address, runs its test functions through bbcpu (interpreter or JIT: BB_JIT) and compares the
  * results with the ones it printed when run natively. tools/cpu/test_jit.sh drives it. */

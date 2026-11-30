@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # tools/cpu/fuzz_jit.sh FILE [trials] [max reports]: builds tests/fuzz_jit.c (arm64) and fuzzes the
 # JIT against the interpreter with the instructions in FILE (a game run with BB_JIT_DUMP=FILE).
 set -euo pipefail

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu: recorded calls of game functions, for checking decompiled ones (bloodborne-recomp's docs/RECOMPILATION.md).
  *
  * BB_RECORD=OFFSET:SIZE[,OFFSET:SIZE...] (image offsets and sizes from tools/recomp/scan.c): calls of

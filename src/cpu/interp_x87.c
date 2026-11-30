@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu interpreter: x87 instructions, with values held as doubles (the game uses x87 in a few
  * plain computations and its libc's printf/strtod). 80-bit memory operands are converted. */
 #include "cpu_internal.h"

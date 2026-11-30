@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # build.sh: out/libbbcpu.a, the library hosts link (src/cpu), and the example host (out/hello).
 # Zydis, the x86 decoder, is built once into deps/
 # (BB_DEPS: another prefix with libZydis.a and libZycore.a). Needs clang, cmake and make.

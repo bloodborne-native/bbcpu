@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* tests/test_a64.c (arm64 hosts): src/cpu/a64.h encodings against the system assembler. */
 #include "../src/cpu/a64.h"
 #include <stdio.h>

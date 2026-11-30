@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu: native versions of game functions (bloodborne-recomp's docs/RECOMPILATION.md). A call of a replaced function
  * reaches the dispatcher (the JIT leaves its first instruction untranslated), and bbcpu_step calls
  * the native function through the guest -> host bridge instead. */

@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # tools/cpu/test_jit.sh: bbcpu on arm64 (interpreter and JIT) against native x86-64 results.
 # Builds tests/jit_guest.c as an x86-64 executable linked at 3 TiB (free in an arm64 process), runs
 # it under Rosetta for the expected results, then tests/test_jit.c with BB_JIT=0 and BB_JIT=1.

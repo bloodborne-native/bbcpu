@@ -2,7 +2,13 @@
 
 [← Documentation](README.md)
 
-This project is licensed under the **GNU GPL v2 or later** ([LICENSE](../LICENSE)).
+This project is licensed under the **Mozilla Public License 2.0** (MPL-2.0, [LICENSE](../LICENSE)).
+Each source file says so in its `SPDX-License-Identifier` line. MPL-2.0 covers each file: changes
+to bbcpu's files are published under MPL-2.0, and programs under other licenses, GPL ones
+included, can link bbcpu.
+
+Until 2026-11-30 bbcpu was licensed under the GNU GPL v2 or later. Every author of its code agreed
+to the change ([issue #2](https://github.com/bloodborne-native/bbcpu/issues/2)).
 
 ## Authors
 

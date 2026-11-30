@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu: a small arm64 instruction emitter for the JIT (jit_arm64.c). Encodings follow the Arm
  * Architecture Reference Manual (A64); only what the translator uses. Registers are 0-31 (31 is
  * xzr/wzr or sp depending on the instruction). */

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* tests/jit_guest.c: x86-64 guest functions for tests/test_jit.c. Built as an x86-64 executable
  * at a fixed base (tools/cpu/test_jit.sh); run natively (Rosetta) it prints the expected results,
  * test_jit.c maps it into an arm64 process and runs the same functions through bbcpu. No libc

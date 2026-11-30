@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* Synthetic faults: exact mapping and register recovery in normal and slow access code. */
 #include "../src/cpu/cpu_internal.h"
 #include <sys/ucontext.h>

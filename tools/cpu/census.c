@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* tools/cpu/census.c ELF...: x86-64 instruction census of executable PT_LOAD segments (linear
  * sweep with Zydis): mnemonic counts, ISA extensions, prefixes and other features an x86-64 to
  * arm64 translator must handle. */

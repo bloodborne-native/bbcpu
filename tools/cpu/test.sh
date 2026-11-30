@@ -1,4 +1,5 @@
 #!/usr/bin/env bash
+# SPDX-License-Identifier: MPL-2.0
 # tools/cpu/test.sh: builds and runs the bbcpu differential test (tests/test_bbcpu.c) on x86-64.
 set -euo pipefail
 cd -- "$(dirname -- "$0")/../.."

@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* Recorded calls of game functions (src/cpu/record.c, docs/RECOMPILATION.md): the format shared by
  * the recorder in the game and tools/recomp/replay.c. Native layout (both sides are arm64 macOS).
  *

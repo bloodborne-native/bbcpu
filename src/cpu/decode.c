@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu decode cache: guest code decoded once per basic block with Zydis into compact BbInsn
  * records. Blocks are immutable once published; lookups are lock-free, inserts take a mutex. */
 #include "cpu_internal.h"

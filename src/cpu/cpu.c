@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu: per-thread guest CPU state and host -> guest calls. */
 #include "cpu_internal.h"
 #include <inttypes.h>

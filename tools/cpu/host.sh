@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MPL-2.0
 # Sourced by the build scripts: this machine's compiler flags and library names.
 #   clang "${arch[@]}"          any target clang is run on
 #   clang "${arch[@]}" "${shared[@]}" ... -o "out/recomp/libX.$lib"

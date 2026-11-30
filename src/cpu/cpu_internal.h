@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu internals: guest state, decoded instructions, helpers shared by the interpreter parts. */
 #ifndef BB_CPU_INTERNAL_H
 #define BB_CPU_INTERNAL_H

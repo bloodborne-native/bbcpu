@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* tests/test_bbcpu.c: differential test of the bbcpu interpreter (x86-64 hosts). Functions in
  * the __TEXT,__bbtest section are "guest code": each runs natively and through bbcpu with random
  * inputs, and the results must match. Calls they make to libc (outside the section) go through

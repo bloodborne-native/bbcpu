@@ -68,7 +68,7 @@ All of it starts at [docs/README.md](docs/README.md), and the
 
 bbcpu grew out of [bbport](https://github.com/deadinside28/bloodborne_pc) by deadinside28 and
 [shadPS4](https://github.com/shadps4-emu/shadPS4), and its authors are in
-[docs/CREDITS.md](docs/CREDITS.md). Licensed under the [GNU GPL v2 or later](LICENSE).
+[docs/CREDITS.md](docs/CREDITS.md). Licensed under the [Mozilla Public License 2.0](LICENSE) (MPL-2.0).
 
 Not affiliated with Sony Interactive Entertainment or FromSoftware. No game code or files are
 included.

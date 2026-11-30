@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu interpreter: integer instructions, control flow and the guest -> host call bridge.
  * Vector and x87 instructions are in interp_vec.c and interp_x87.c. Flags are computed eagerly. */
 #include "cpu_internal.h"

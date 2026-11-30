@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu interpreter: SSE/AVX instructions. Legacy SSE forms merge into the destination and keep
  * bits 128-255; VEX forms take a separate first source and zero the bits above their width. */
 #include "cpu_internal.h"

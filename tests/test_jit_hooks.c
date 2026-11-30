@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* Native functions, host functions, guards and probes reached from guest code (tools/cpu/test_jit.sh runs it
  * translated and interpreted): each runs once per call, with the guest's registers. */
 #include "../src/cpu/bbcpu.h"

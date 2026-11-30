@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* tests/fuzz_jit.c (arm64): differential fuzzing of the bbcpu JIT against its interpreter, one
  * instruction at a time. Input: the instructions a game run translated natively (BB_JIT_DUMP=file,
  * hex bytes per line). Each runs from random register, flag, vector and memory states through

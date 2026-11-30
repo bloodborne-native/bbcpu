@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu_hostcall(fn, BbHostArgs *a): calls host function fn with a guest call's arguments.
  * BbHostArgs (cpu_internal.h): gpr[8] @0, stack[16] @64, xmm[8] (32-byte slots) @192,
  * rax @448, rdx @456, xmm0 @464, xmm1 @496. */

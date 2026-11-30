@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* The runtime interface of recompiled game code (bloodborne-recomp's docs/RECOMPILATION.md): what the C written by
  * tools/recomp/bbrecomp.c includes, and what the program (the game, tools/recomp/replay.c) gives it.
  *

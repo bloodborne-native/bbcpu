@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* tools/cpu/encodings.c ELF [MNEMONIC,...] [MAX]: the distinct encodings (hex bytes per line) of
  * the instructions in an x86-64 ELF's executable PT_LOAD segments (linear sweep with Zydis), all of
  * them or those of the listed mnemonics, at most MAX (default 2000) per mnemonic. Input for

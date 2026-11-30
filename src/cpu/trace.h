@@ -1,3 +1,4 @@
+/* SPDX-License-Identifier: MPL-2.0 */
 /* bbcpu: running one guest function instruction by instruction with its memory accesses seen
  * (record.c): the recorder of BB_RECORD and tools/recomp/replay.c. */
 #ifndef BB_CPU_TRACE_H
