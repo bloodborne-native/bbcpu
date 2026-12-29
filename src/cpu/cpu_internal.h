@@ -72,6 +72,9 @@ typedef struct BbCpu {
     uint32_t recomp_pending;
 } BbCpu;
 
+/* recomp.c: this thread's frames for calls into the translator, freed (bbcpu_thread_exit). */
+void bbcpu_recomp_thread_exit(void);
+
 /* Operand of a decoded instruction (compact copy of Zydis's). */
 enum { OP_NONE, OP_REG, OP_MEM, OP_IMM, OP_AGEN };
 enum { RK_GPR, RK_VEC, RK_X87, RK_OTHER };

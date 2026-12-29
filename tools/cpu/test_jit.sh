@@ -27,3 +27,9 @@ clang -arch arm64 -O2 -std=gnu11 -I"$D/include" tests/test_jit_hooks.c src/cpu/*
     src/cpu/hostcall.S "$D/lib/libZydis.a" "$D/lib/libZycore.a" -o out/test_jit_hooks
 BB_JIT=0 out/test_jit_hooks
 out/test_jit_hooks
+
+# Threads that ran guest code leave none of their CPU state behind.
+clang -arch arm64 -O2 -std=gnu11 -I"$D/include" tests/test_thread_exit.c src/cpu/*.c \
+    src/cpu/hostcall.S "$D/lib/libZydis.a" "$D/lib/libZycore.a" -o out/test_thread_exit
+BB_JIT=0 out/test_thread_exit
+out/test_thread_exit
